@@ -1,0 +1,146 @@
+{
+  "id": "sample-run-nasa-facts-v1",
+  "is_sample": true,
+  "sample_label": "Pre-analyzed sample fixture · not a live result",
+  "fixture_version": "1.0.0",
+  "title": "Sample run · Mars facts",
+  "input": {
+    "question": "Review a short answer about Mars.",
+    "context": "Static example fixture for client evaluation.",
+    "provider": "TruthLens sample fixture",
+    "mode": "standard",
+    "answer": "Mars has two natural moons, Phobos and Deimos. Mars has a thick atmosphere made mostly of oxygen. Mars is currently warm."
+  },
+  "live_verification_available": false,
+  "warnings": [
+    "This is a static demonstration fixture. Its example statuses and evidence excerpts were prepared in advance; this run did not fetch or assess live pages."
+  ],
+  "claims": [
+    {
+      "claim_id": "sample-c001",
+      "original_text": "Mars has two natural moons, Phobos and Deimos.",
+      "claim_type": "FACTUAL",
+      "classification": "FACTUAL",
+      "entities": ["Mars", "Phobos", "Deimos"],
+      "dates": [],
+      "numbers": ["two"],
+      "ambiguity_notes": [],
+      "logical_notes": [],
+      "extraction_warnings": [],
+      "arithmetic": null,
+      "evidence": [
+        {
+          "evidence_id": "sample-c001-e1",
+          "title": "Mars Moons: Facts",
+          "domain": "science.nasa.gov",
+          "url": "https://science.nasa.gov/mars/moons/facts/",
+          "snippet": "",
+          "excerpt": "Sample evidence excerpt: NASA's Mars moons page identifies Phobos and Deimos as Mars's two natural moons.",
+          "publication_date": null,
+          "retrieved_at": null,
+          "retrieval_status": "SAMPLE_FIXTURE",
+          "relationship": "supports",
+          "assessment_reason": "The prepared example evidence states that Mars has two moons, Phobos and Deimos.",
+          "is_primary_source": true,
+          "is_sample_fixture": true
+        }
+      ],
+      "reasoning": "In this prepared example, the cited NASA page directly matches the number and names in the claim. This is fixture data, not a live check.",
+      "recommended_status": "SUPPORTED",
+      "final_status": "SUPPORTED",
+      "risk_flags": []
+    },
+    {
+      "claim_id": "sample-c002",
+      "original_text": "Mars has a thick atmosphere made mostly of oxygen.",
+      "claim_type": "FACTUAL",
+      "classification": "FACTUAL",
+      "entities": ["Mars"],
+      "dates": [],
+      "numbers": [],
+      "ambiguity_notes": [],
+      "logical_notes": [],
+      "extraction_warnings": [],
+      "arithmetic": null,
+      "evidence": [
+        {
+          "evidence_id": "sample-c002-e1",
+          "title": "Mars: Facts",
+          "domain": "science.nasa.gov",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "snippet": "",
+          "excerpt": "Sample evidence excerpt: NASA describes Mars's atmosphere as very thin and composed mostly of carbon dioxide.",
+          "publication_date": null,
+          "retrieved_at": null,
+          "retrieval_status": "SAMPLE_FIXTURE",
+          "relationship": "contradicts",
+          "assessment_reason": "The prepared example evidence conflicts with the claim's description of a thick, oxygen-rich atmosphere.",
+          "is_primary_source": true,
+          "is_sample_fixture": true
+        }
+      ],
+      "reasoning": "In this prepared example, the cited NASA page conflicts with the claim's description of Mars's atmosphere. This is fixture data, not a live check.",
+      "recommended_status": "CONTRADICTED",
+      "final_status": "CONTRADICTED",
+      "risk_flags": [
+        {
+          "code": "fixture-conflict",
+          "label": "Conflicting evidence",
+          "tone": "red",
+          "detail": "The prepared example evidence conflicts with this claim."
+        }
+      ]
+    },
+    {
+      "claim_id": "sample-c003",
+      "original_text": "Mars is currently warm.",
+      "claim_type": "FACTUAL",
+      "classification": "FACTUAL",
+      "entities": ["Mars"],
+      "dates": [],
+      "numbers": [],
+      "ambiguity_notes": ["The word currently needs a defined place, season, and time frame."],
+      "logical_notes": [],
+      "extraction_warnings": [],
+      "arithmetic": null,
+      "evidence": [
+        {
+          "evidence_id": "sample-c003-e1",
+          "title": "Mars: Facts",
+          "domain": "science.nasa.gov",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "snippet": "",
+          "excerpt": "Sample evidence excerpt: NASA describes Mars as a cold desert world; the claim still needs a location and time frame to assess 'currently warm'.",
+          "publication_date": null,
+          "retrieved_at": null,
+          "retrieval_status": "SAMPLE_FIXTURE",
+          "relationship": "neither",
+          "assessment_reason": "The claim does not specify a location, season, or time frame.",
+          "is_primary_source": true,
+          "is_sample_fixture": true
+        }
+      ],
+      "reasoning": "The word 'currently' needs a location and time frame before a temperature claim can be fairly assessed.",
+      "recommended_status": "NEEDS_CONTEXT",
+      "final_status": "NEEDS_CONTEXT",
+      "risk_flags": [
+        {
+          "code": "missing-time-frame",
+          "label": "Context gap",
+          "tone": "amber",
+          "detail": "Add a location and time frame to make 'currently warm' assessable."
+        }
+      ]
+    }
+  ],
+  "claim_relationship_map": {
+    "nodes": [
+      { "claim_id": "sample-c001", "text": "Mars has two natural moons, Phobos and Deimos.", "status": "SUPPORTED" },
+      { "claim_id": "sample-c002", "text": "Mars has a thick atmosphere made mostly of oxygen.", "status": "CONTRADICTED" },
+      { "claim_id": "sample-c003", "text": "Mars is currently warm.", "status": "NEEDS_CONTEXT" }
+    ],
+    "edges": [],
+    "relationship_count": 0,
+    "empty_message": "This sample fixture contains no claim-to-claim relationship example."
+  }
+}

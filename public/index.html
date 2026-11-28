@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="TruthLens AI examines claims, evidence, and uncertainty in AI-generated answers.">
+  <title>TruthLens AI — Evidence, examined</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#dashboard" aria-label="TruthLens AI dashboard">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 16s4.8-8 13-8 13 8 13 8-4.8 8-13 8S3 16 3 16Z"/><circle cx="16" cy="16" r="4"/><path d="m13.7 16 1.5 1.5 3.3-3.6"/></svg></span>
+        <span><strong>truthlens</strong><small>AI RELIABILITY INTELLIGENCE</small></span>
+      </a>
+      <nav class="nav-list">
+        <div class="nav-label">OVERVIEW</div>
+        <a href="#dashboard" data-route="dashboard"><span class="nav-icon">◫</span>Dashboard</a>
+        <a href="#analyze" data-route="analyze"><span class="nav-icon">⊹</span>Manual analysis</a>
+        <div class="nav-label nav-group-label">INTELLIGENCE</div>
+        <a href="#intelligence" data-route="intelligence"><span class="nav-icon">✳</span>Hallucination intelligence</a>
+        <a href="#sources" data-route="sources"><span class="nav-icon">◈</span>Sources &amp; trust</a>
+        <a href="#compare" data-route="compare"><span class="nav-icon">⇄</span>Compare answers</a>
+        <div class="nav-label nav-group-label">WORKSPACE</div>
+        <a href="#history" data-route="history"><span class="nav-icon">◷</span>History</a>
+        <a href="#benchmarks" data-route="benchmarks"><span class="nav-icon">▥</span>Benchmark lab</a>
+        <a href="#about" data-route="about"><span class="nav-icon">ⓘ</span>About</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><div class="note-mark">✳</div><strong>Evidence over certainty.</strong><p>See what can be supported, challenged, or left open.</p></div>
+        <div class="sidebar-foot"><span class="status-dot"></span><span id="service-status">Checking services…</span></div>
+      </div>
+    </aside>
+    <div class="main-column">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>TruthLens</span><span class="crumb-sep">/</span><strong id="page-label">Dashboard</strong></div>
+        <div class="top-actions"><span class="local-badge"><span class="mini-lock">◈</span> Stored on this device</span><span class="avatar" aria-label="Local workspace" title="Local workspace">T</span></div>
+      </header>
+      <main id="view" class="content" tabindex="-1"></main>
+      <footer class="footer">TruthLens AI <span>·</span> Evidence-informed, transparent, and open about uncertainty.</footer>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

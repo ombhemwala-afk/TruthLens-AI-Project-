@@ -1,0 +1,93 @@
+Security Policy
+
+🔐 Security at TruthLens AI
+
+Security and responsible disclosure are important to the TruthLens AI project.
+
+TruthLens AI integrates external AI and search services, processes user-provided content, and handles API credentials. We encourage security researchers and contributors to report potential vulnerabilities responsibly.
+
+Supported Versions
+
+Security updates are intended for the latest version available on the "main" branch.
+
+Version| Security Support
+Latest ("main")| Supported
+Older versions| Not guaranteed
+
+Reporting a Vulnerability
+
+If you discover a potential security vulnerability, please report it responsibly.
+
+Preferred reporting method:
+
+1. Visit the repository's GitHub Security tab.
+2. Use Report a vulnerability if private vulnerability reporting is enabled.
+3. Provide a clear description of the issue.
+4. Include reproduction steps and potential impact where possible.
+5. Allow the maintainer time to investigate before public disclosure.
+
+If private vulnerability reporting is unavailable, contact the repository maintainer through their GitHub profile to arrange private communication.
+
+GitHub: https://github.com/ombhemwala-afk
+
+Please do not disclose exploitable vulnerabilities through public GitHub issues.
+
+Security Scope
+
+The following areas are relevant to security reports:
+
+- API key and credential exposure.
+- Environment variable misconfiguration.
+- Server-side API security.
+- Unauthorized access to analysis endpoints.
+- Input validation and injection vulnerabilities.
+- Cross-site scripting (XSS).
+- Sensitive information exposure.
+- Insecure data handling.
+- Dependency vulnerabilities.
+- Privacy and data leakage.
+
+API Key and Secret Management
+
+TruthLens AI recommends the following practices:
+
+- Store API keys in server-side environment variables.
+- Never commit ".env" files.
+- Maintain ".env.example" with placeholder values only.
+- Never expose private API keys in frontend JavaScript.
+- Never publish API credentials in screenshots, logs, or documentation.
+- Rotate credentials immediately if they are accidentally exposed.
+
+Responsible Disclosure Guidelines
+
+Please:
+
+- Provide accurate and reproducible vulnerability reports.
+- Avoid accessing or modifying other people's data.
+- Do not disrupt the availability of the application.
+- Do not publicly disclose vulnerabilities before coordinating with the maintainer.
+- Avoid testing against systems without authorization.
+
+Response Process
+
+The maintainer will make reasonable efforts to:
+
+1. Review the vulnerability report.
+2. Reproduce and assess the reported issue.
+3. Determine its severity and potential impact.
+4. Develop and validate an appropriate fix.
+5. Publish relevant security updates when appropriate.
+
+Response and remediation times are not guaranteed.
+
+Disclaimer
+
+TruthLens AI is an independent development project. This security policy describes the intended vulnerability-reporting process and does not constitute a guarantee that the application is free from security vulnerabilities.
+
+---
+
+Maintained by: "Om Bhemwala" (https://github.com/ombhemwala-afk)
+
+Project: "TruthLens AI" (https://github.com/ombhemwala-afk/TruthLens-AI-Project-)
+
+See the Evidence. Understand the Answer.
